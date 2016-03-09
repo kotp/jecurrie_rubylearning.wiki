@@ -13,3 +13,9 @@ command line `gem install weebelos`.
 * rubydoctest
 
 These are presented there in alphabetical order.
+
+To use rubydoctest you can enter the following at the terminal:
+
+`rubydoctest 1_week/6e_convert.rb`
+
+This assumes that you are in the project folder, of course.
